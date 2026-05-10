@@ -1,0 +1,31 @@
+import React from 'react';
+export default function Page(){
+const speakers=['Leading Arbitrators','Corporate Counsel','Mediators','Academics'];
+const agenda=[['11 Juin 2026','Ouverture officielle, panels régionaux, networking'],['12 Juin 2026','Ateliers ADR, tendances internationales, clôture']];
+return <div className='min-h-screen bg-white text-slate-800 font-sans'>
+<section className='relative overflow-hidden bg-gradient-to-br from-teal-100 via-white to-cyan-100'>
+<div className='absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,_#38bdf8,_transparent_40%),radial-gradient(circle_at_bottom_left,_#14b8a6,_transparent_35%)]'></div>
+<div className='relative max-w-6xl mx-auto px-6 py-24'>
+<div className='inline-block border border-teal-700 text-teal-800 px-4 py-2 tracking-[0.25em] text-sm rounded-full'>À VOS AGENDAS</div>
+<h1 className='mt-8 text-5xl md:text-7xl font-bold leading-tight'>Journées Maghrébines de l'Arbitrage et des ADR</h1>
+<p className='mt-6 text-xl max-w-3xl text-slate-600'>Pensées comme un rendez-vous régional inédit, ces journées réunissent les acteurs de l’arbitrage, de la médiation et des modes alternatifs de règlement des différends.</p>
+<div className='mt-8 flex flex-wrap gap-4 text-lg'>
+<div className='bg-white/80 rounded-2xl px-5 py-3 shadow'>11–12 Juin 2026</div>
+<div className='bg-white/80 rounded-2xl px-5 py-3 shadow'>Tunis, Tunisie</div>
+</div>
+<div className='mt-10 flex gap-4'>
+<a href='#register' className='px-6 py-3 rounded-2xl bg-teal-700 text-white shadow'>S'inscrire</a>
+<a href='#agenda' className='px-6 py-3 rounded-2xl border border-slate-300 bg-white'>Programme</a>
+</div>
+</div></section>
+<section className='max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-8'>
+<div className='md:col-span-2'><h2 className='text-3xl font-semibold'>À propos</h2><p className='mt-4 text-slate-600 leading-8'>Ces journées ont pour ambition de favoriser les rencontres, le partage d’expertise et les discussions autour des évolutions récentes de la pratique arbitrale et des ADR aux niveaux maghrébin et international.</p></div>
+<div className='bg-slate-50 rounded-3xl p-6 shadow'><h3 className='font-semibold text-xl'>Organisateurs</h3><p className='mt-3 text-slate-600'>Ifriqya Arbitration Forum<br/>ICC Tunisia</p></div>
+</section>
+<section id='speakers' className='bg-slate-50 py-16'><div className='max-w-6xl mx-auto px-6'><h2 className='text-3xl font-semibold'>Intervenants</h2><div className='grid md:grid-cols-4 gap-6 mt-8'>{speakers.map((s,i)=><div key={i} className='bg-white p-6 rounded-3xl shadow'><div className='h-20 w-20 rounded-full bg-gradient-to-br from-teal-200 to-cyan-200 mb-4'></div><div className='font-medium'>{s}</div><div className='text-sm text-slate-500 mt-1'>Annonce à venir</div></div>)}</div></div></section>
+<section id='agenda' className='py-16'><div className='max-w-6xl mx-auto px-6'><h2 className='text-3xl font-semibold'>Programme</h2><div className='mt-8 space-y-4'>{agenda.map((a,i)=><div key={i} className='border rounded-3xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-3'><div className='font-semibold text-teal-700'>{a[0]}</div><div className='text-slate-600'>{a[1]}</div></div>)}</div></div></section>
+<section className='bg-gradient-to-r from-teal-700 to-cyan-700 text-white py-16'><div className='max-w-6xl mx-auto px-6'><h2 className='text-3xl font-semibold'>Sponsors & Partners</h2><div className='grid md:grid-cols-3 gap-6 mt-8'>{['Gold Partner','Strategic Partner','Institutional Partner'].map((x,i)=><div key={i} className='bg-white/10 rounded-3xl p-8'>{x}</div>)}</div></div></section>
+<section id='register' className='py-20'><div className='max-w-3xl mx-auto px-6 text-center'><h2 className='text-4xl font-bold'>Réservez votre place</h2><p className='mt-4 text-slate-600'>Les inscriptions ouvriront prochainement.</p><button className='mt-8 px-8 py-4 rounded-2xl bg-teal-700 text-white'>Register Now</button></div></section>
+<footer className='border-t py-8 text-center text-slate-500'>© 2026 Journées Maghrébines de l'Arbitrage et des ADR</footer>
+</div>
+}
